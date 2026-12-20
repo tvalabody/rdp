@@ -3,11 +3,11 @@
   "update": {
     "enabled": true,
     "force_update": true,
-    "version": "6.3.2",
-    "versionCode": 28,
+    "version": "6.4.0",
+    "versionCode": 29,
     "title": "تحديث إجباري جديد",
     "message": "يرجى حذف النسخة الحالية أو الدخول إلى التليجرام للحصول على التحديث. يرجى تحديث التطبيق إلى أحدث إصدار لمواصلة الاستخدام والاستفادة من التحسينات الجديدة.",
-    "download_url": "https://www.mediafire.com/file/rjcescds9j8p5bz/بغداديونTV_6.3.2.apk/file",
+    "download_url": "https://github.com/tvalabody/33.m3u/raw/refs/heads/main/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%D9%8A%D9%88%D9%86TV_6.4.0.apk",
     "button_text": "تحديث الآن",
     "telegram": {
       "enabled": true,
